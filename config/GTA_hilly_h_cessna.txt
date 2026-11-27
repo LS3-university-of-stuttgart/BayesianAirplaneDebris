@@ -1,0 +1,50 @@
+# scenario configuration for ibis_workflow.py
+
+course: 262
+planeVel: 90
+sinkRate: -30
+phi: 0.55
+c: 0.4
+b: 0.75
+
+debris_ordering: close_biased
+
+planeMass: 1725.0
+planeLen: 15.88
+minDebris: 0.05
+minP: 5
+maxP: 25
+devP: 5
+
+impactLoc: [200, 200, 113]
+lowestPoint: 0
+highestPoint: 1000
+
+particle_number: 50
+regularization_percentages: [10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+converging_regu: False
+heatmap_size: 100
+identifier: [1, 1, 1, 1, 1]
+
+sc_name: GTA_hilly_h_cessna_moresample
+sampling_propagation: low_variance
+sampling_prediction: standard
+n_o_pred_samples: 200
+distance_bias: unbiased
+
+prior_identifier: [unif, unif, unif, unif, 0]
+prior_bounds: [[0, 359], [50, 200], [-90, -15], [0.1, 0.81], [0.2, 1.2], [0.1, 1.6]]
+prior_positional: [0., 0., 0., 0., 0., 0.]
+prior_spread: [4., 1., 1., 1., 1., 1.]
+
+ptCloud direct load: True
+library load: False
+path_laspy: 
+path_ptCloud: Metadata/point_clouds/GTA_point_cloud_hilly_houses.npz
+path_library: 
+
+verbose_level: 1
+debugging_mode: False
+exhaustive_save: False
+export_mode: True
+visualization_mode: True

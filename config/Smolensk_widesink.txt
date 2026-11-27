@@ -1,0 +1,52 @@
+# for ibis_workflow.py: Smolensk test with the sink-rate prior as wide as for Remscheid (-235 to -2 m/s); velocity 72 +- 10 m/s
+
+course: 252
+planeVel: 72
+sinkRate: -8
+phi: 0.75
+c: 0.35
+b: 1.0
+
+debris_ordering: close_biased
+
+planeMass: 55300
+planeLen: 47.92
+minDebris: 0.05
+minP: 0
+maxP: 5
+devP: 2
+
+impactLoc: [1901.28, -1843.27, 259.0]
+lowestPoint: 0
+highestPoint: 10000
+
+particle_number: 100
+regularization_percentages: [30.0, 20.0, 10.0, 10.0, 10.0, 10.0]
+converging_regu: False
+heatmap_size: 100
+identifier: [0, 1, 1, 1, 1]
+
+sc_name: Smolensk_widesink_moresample
+sampling_propagation: low_variance
+sampling_prediction: standard
+n_o_pred_samples: 250
+distance_bias: unbiased
+
+prior_identifier: [unif, unif, unif, unif, 0]
+prior_bounds: [[0, 360], [62, 82], [-235, -2], [0.05, 0.95],[0.05, 1.5],[0.05, 2.0]]
+prior_positional: [0., 0., 0., 0., 0., 0.]
+prior_spread: [1., 1., 1., 1., 1., 1.]
+
+ptCloud direct load: True
+library load: False
+import_target: True
+path_laspy: Metadata/merged2Cut06_1.laz
+path_ptCloud: Metadata/point_clouds/smolensk_heightmap_geotiff_addpt_fix.npz
+path_library: 
+path_target: Metadata/Smolensk_Debris_with_Mass.csv
+
+verbose_level: 1
+debugging_mode: False
+exhaustive_save: False
+export_mode: True
+visualization_mode: True

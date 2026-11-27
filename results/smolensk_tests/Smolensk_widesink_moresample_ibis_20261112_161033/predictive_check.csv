@@ -1,0 +1,8 @@
+run,percent,n_revealed,n_hidden,map,cov50,cov80,cov95,area80_m2,mean_logdens_hidden
+Smolensk_widesink_moresample_ibis_20261112_161033,10,6,54,model,0.537,1,1,1.032e+04,-9.146
+Smolensk_widesink_moresample_ibis_20261112_161033,10,6,54,baseline,0.1852,0.2222,0.2222,738.5,-10.56
+Smolensk_widesink_moresample_ibis_20261112_161033,30,18,42,model,0.5952,1,1,1.249e+04,-9.284
+Smolensk_widesink_moresample_ibis_20261112_161033,30,18,42,baseline,0.2857,0.4524,0.5952,1933,-8.771
+Smolensk_widesink_moresample_ibis_20261112_161033,50,30,30,model,0.5667,1,1,1.238e+04,-9.298
+Smolensk_widesink_moresample_ibis_20261112_161033,50,30,30,baseline,0.2333,0.5,0.6333,2383,-8.797
+Smolensk_widesink_moresample_ibis_20261112_161033,100,60,0,model (all pieces, in-sample),0.7,1,1,1.402e+04,-9.29

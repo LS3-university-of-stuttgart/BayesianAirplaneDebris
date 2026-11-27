@@ -1,0 +1,50 @@
+# scenario configuration for ibis_workflow.py
+
+course: 320
+planeVel: 100
+sinkRate: -30
+phi: 0.5
+c: 0.35
+b: 1.0
+
+debris_ordering: close_biased
+
+planeMass: 6640
+planeLen: 17.90
+minDebris: 0.05
+minP: 0
+maxP: 5
+devP: 1
+
+impactLoc: [-1050, -50, 46]
+lowestPoint: 0
+highestPoint: 1000
+
+particle_number: 50
+regularization_percentages: [10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+converging_regu: False
+heatmap_size: 120
+identifier: [1, 1, 1, 0, 0]
+
+sc_name: GTA_golf_learjet_moresample
+sampling_propagation: low_variance
+sampling_prediction: standard
+n_o_pred_samples: 200
+distance_bias: unbiased
+
+prior_identifier: [unif, unif, unif, 0, 0]
+prior_bounds: [[0, 359], [50, 280], [-80, -10], [0.1, 0.81], [0.2, 1.2], [0.1, 1.6]]
+prior_positional: [0., 0., 0., 0., 0., 0.]
+prior_spread: [4., 1., 1., 1., 1., 1.]
+
+ptCloud direct load: True
+library load: False
+path_laspy: 
+path_ptCloud: Metadata/point_clouds/GTA_point_cloud_golf.npz
+path_library: 
+
+verbose_level: 1
+debugging_mode: False
+exhaustive_save: False
+export_mode: True
+visualization_mode: True

@@ -1,0 +1,51 @@
+{
+  "ibis_run": "results/restored_mass/GTA_golf_learjet_moresample_ibis_20261104_153601",
+  "config": "config/GTA_golf_learjet.txt",
+  "arguments": {
+    "run": "results/restored_mass/GTA_golf_learjet_moresample_ibis_20261104_153601",
+    "analyze": null,
+    "library": 1000,
+    "proposal": "run",
+    "prior_weight": 0.2,
+    "inflation": 2.0,
+    "bandwidths": [
+      0.5,
+      0.75,
+      1.5,
+      2.0
+    ],
+    "neff": [
+      1,
+      5,
+      20
+    ],
+    "fractions": [
+      10,
+      30,
+      50,
+      100
+    ],
+    "sims": null,
+    "workers": 32,
+    "seed": 1,
+    "out": "results/restored_mass"
+  },
+  "inferred": [
+    "course",
+    "planeVel",
+    "sinkRate"
+  ],
+  "sims_per_half": 120,
+  "n_target": 86,
+  "library_in_support": 784,
+  "start": "2026-11-06 15:41:55",
+  "git_commit": "9434fdb9ba23053bcae853e14ca768ec021100ff",
+  "git_dirty": false,
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "end": "2026-11-06 17:41:55",
+  "hours": 1.9997875786367028,
+  "simulations_failed": 0
+}

@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+laspy[lazrs]  # lazrs backend reads .laz files
+pandas   # figures 5 and 7
+seaborn  # figures 5 and 7

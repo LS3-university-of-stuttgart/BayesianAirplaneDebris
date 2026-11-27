@@ -1,0 +1,7 @@
+cell_coordinates,map,share50,share80,share95,spearman_finds,spearman_all
+centres,model, all pieces,0.7590,0.9611,0.9717,0.7077,0.5027
+centres,model, lightest 25 %,0.6686,0.9403,0.9717,0.6215,0.4662
+centres,baseline (large pieces),0.5257,0.7658,0.8477,0.7475,0.6465
+corners,model, all pieces,0.8459,0.9588,0.9681,0.7528,0.4855
+corners,model, lightest 25 %,0.7026,0.9546,0.9697,0.6828,0.4558
+corners,baseline (large pieces),0.5051,0.7062,0.8778,0.7582,0.6246

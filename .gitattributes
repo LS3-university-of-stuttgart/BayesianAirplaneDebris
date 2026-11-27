@@ -1,0 +1,6 @@
+* text=auto
+*.png binary
+*.npz binary
+*.npy binary
+*.laz binary
+*.pkl binary

@@ -1,0 +1,8 @@
+run,percent,n_revealed,n_hidden,map,cov50,cov80,cov95,area80_m2,mean_logdens_hidden
+Remscheid_calibration_moresample_ibis_20261104_151416,10,17,160,model,0.6438,0.9313,0.9938,2.764e+04,-10.13
+Remscheid_calibration_moresample_ibis_20261104_151416,10,17,160,baseline,0.3187,0.5687,0.6312,2824,-12.54
+Remscheid_calibration_moresample_ibis_20261104_151416,30,53,124,model,0.5968,0.9032,0.9919,2.385e+04,-10.12
+Remscheid_calibration_moresample_ibis_20261104_151416,30,53,124,baseline,0.3387,0.5242,0.7177,3354,-12.49
+Remscheid_calibration_moresample_ibis_20261104_151416,50,88,89,model,0.5393,0.8764,0.9888,2.605e+04,-10.34
+Remscheid_calibration_moresample_ibis_20261104_151416,50,88,89,baseline,0.2247,0.4045,0.5056,2726,-15.42
+Remscheid_calibration_moresample_ibis_20261104_151416,100,177,0,model (all pieces, in-sample),0.678,0.9718,0.9944,3.021e+04,-10.08

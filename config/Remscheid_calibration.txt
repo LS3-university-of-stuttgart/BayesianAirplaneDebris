@@ -1,0 +1,52 @@
+# scenario configuration for ibis_workflow.py
+
+course: 167
+planeVel: 150
+sinkRate: -60
+phi: 0.5
+c: 0.35
+b: 1.0
+
+debris_ordering: close_biased
+
+planeMass: 11726.27
+planeLen: 17.53
+minDebris: 0.05
+minP: 13.2
+maxP: 28.15
+devP: 5
+
+impactLoc: [371468.11, 5672127.86, 290]
+lowestPoint: 0
+highestPoint: 10000
+
+particle_number: 100
+regularization_percentages: [30.0, 20.0, 20.0, 20.0, 20.0, 20.0]
+converging_regu: False
+heatmap_size: 100
+identifier: [0, 0, 1, 1, 1]
+
+sc_name: Remscheid_calibration_moresample
+sampling_propagation: low_variance
+sampling_prediction: standard
+n_o_pred_samples: 250
+distance_bias: unbiased
+
+prior_identifier: [unif, unif, unif, unif, 0]
+prior_bounds: [[0, 360], [50, 250], [-235, -15], [0.05, 0.95],[0.05, 1.5],[0.05, 2.0]]
+prior_positional: [0., 0., 0., 0., 0., 0.]
+prior_spread: [1., 1., 1., 1., 1., 1.]
+
+ptCloud direct load: False
+library load: False
+import_target: True
+path_laspy: Metadata/merged2Cut06_1.laz
+path_ptCloud:  
+path_library: 
+path_target: Metadata/Remscheid_Debris_with_Mass.csv
+
+verbose_level: 1
+debugging_mode: False
+exhaustive_save: False
+export_mode: True
+visualization_mode: True

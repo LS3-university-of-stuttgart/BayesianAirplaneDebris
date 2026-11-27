@@ -1,0 +1,19 @@
+# Exact package versions used for the revision runs (Python 3.14.4).
+# Taken from the environment on the compute server (pip freeze, 2026-10-20).
+# Install with:  python -m pip install -r requirements-lock.txt
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+kiwisolver==1.5.1
+laspy==2.7.0
+lazrs==0.8.2
+matplotlib==3.11.2
+numpy==2.5.4
+packaging==26.3
+pandas==3.0.6
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+scipy==1.18.1
+seaborn==0.13.2
+six==1.17.0

@@ -1,0 +1,8 @@
+run,percent,n_revealed,n_hidden,map,cov50,cov80,cov95,area80_m2,mean_logdens_hidden
+GTA_golf_learjet_moresample_ibis_20261106_131007,10,13,118,model,0.678,0.9915,1,4.922e+04,-10.42
+GTA_golf_learjet_moresample_ibis_20261106_131007,10,13,118,baseline,0.1949,0.2881,0.3475,2613,-12.78
+GTA_golf_learjet_moresample_ibis_20261106_131007,30,39,92,model,0.8261,0.9891,1,5.062e+04,-10.36
+GTA_golf_learjet_moresample_ibis_20261106_131007,30,39,92,baseline,0.2174,0.3696,0.3913,4402,-12.85
+GTA_golf_learjet_moresample_ibis_20261106_131007,50,65,66,model,0.5,0.9848,1,4.946e+04,-10.55
+GTA_golf_learjet_moresample_ibis_20261106_131007,50,65,66,baseline,0.1667,0.3939,0.4242,5286,-11.75
+GTA_golf_learjet_moresample_ibis_20261106_131007,100,131,0,model (all pieces, in-sample),0.8168,0.9924,1,4.784e+04,-10.3

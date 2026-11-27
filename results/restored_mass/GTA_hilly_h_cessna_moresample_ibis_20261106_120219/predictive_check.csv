@@ -1,0 +1,8 @@
+run,percent,n_revealed,n_hidden,map,cov50,cov80,cov95,area80_m2,mean_logdens_hidden
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,10,4,40,model,0.7,1,1,6.368e+04,-10.62
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,10,4,40,baseline,0,0.025,0.025,421.7,-143.7
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,30,13,31,model,0.7419,1,1,6.479e+04,-10.63
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,30,13,31,baseline,0.1935,0.5484,0.6452,5655,-11.33
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,50,22,22,model,0.6364,1,1,7.122e+04,-10.82
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,50,22,22,baseline,0.09091,0.5455,0.6364,6741,-12.04
+GTA_hilly_h_cessna_moresample_ibis_20261106_120219,100,44,0,model (all pieces, in-sample),0.7955,0.9773,1,5.352e+04,-10.34
